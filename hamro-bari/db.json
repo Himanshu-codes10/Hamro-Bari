@@ -1,0 +1,204 @@
+{
+  "customers": [
+    {
+      "customer_id": 1,
+      "name": "Ram Bahadur",
+      "email": "ram@hamrobari.com",
+      "phone": "9841234567",
+      "password_hash": "$2b$10$JvxfudrtISs0XhfVf5.FlexJHQ.L8GI4LfJH4bB/gKOuMF5faKD8e",
+      "role": "customer",
+      "is_verified": false,
+      "created_at": "2026-07-24T14:53:02.592Z"
+    },
+    {
+      "customer_id": 2,
+      "name": "Lochan Bhatta",
+      "email": "lochan@hamrobari.com",
+      "phone": "9841234567",
+      "role": "customer",
+      "is_verified": true,
+      "created_at": "2026-07-24T16:10:00.000Z"
+    },
+    {
+      "name": "lochan",
+      "email": "lochanbhatta@gmail.com",
+      "phone": "9762295099",
+      "address": "Kathmandu, Nepal",
+      "password_hash": "$2b$10$4UEDzJy.zdJQsjH4MiVKP.4EwYC0kCcXFLDFp0ErL4RKq6Z656Tm6",
+      "customer_id": 3,
+      "role": "customer",
+      "is_verified": false,
+      "created_at": "2026-07-25T16:56:46.987Z"
+    }
+  ],
+  "admins": [
+    {
+      "admin_id": 1,
+      "username": "adminUser",
+      "password_hash": "$2b$10$IinqpotSPZhqpv8F8Q.OzeAywuT3pr4y7UL3vKxIOsSjo3fWLcyIi",
+      "role": "admin",
+      "created_at": "2026-07-24T14:53:02.482Z"
+    },
+    {
+      "admin_id": 2,
+      "username": "staffMember",
+      "password_hash": "$2b$10$IinqpotSPZhqpv8F8Q.OzeAywuT3pr4y7UL3vKxIOsSjo3fWLcyIi",
+      "role": "staff",
+      "created_at": "2026-07-24T14:53:02.483Z"
+    }
+  ],
+  "products": [],
+  "orders": [],
+  "order_details": [],
+  "audit_logs": [
+    {
+      "user_type": "customer",
+      "user_id": 3,
+      "username": "lochan",
+      "action": "LOGIN_CUSTOMER",
+      "details": "Customer logged in: lochanbhatta@gmail.com / 9762295099",
+      "ip_address": "2405:acc0:1504:366c:a940:43f2:88ed:5f5d, 169.254.169.126",
+      "log_id": 15,
+      "timestamp": "2026-07-25T16:56:59.500Z"
+    },
+    {
+      "user_type": "customer",
+      "user_id": 3,
+      "username": "lochan",
+      "action": "REGISTER_CUSTOMER",
+      "details": "Customer registered successfully with Nepali mobile (+977 9762295099): lochan (lochanbhatta@gmail.com)",
+      "ip_address": "2405:acc0:1504:366c:a940:43f2:88ed:5f5d, 169.254.169.126",
+      "log_id": 14,
+      "timestamp": "2026-07-25T16:56:46.988Z"
+    },
+    {
+      "user_type": "admin",
+      "user_id": 1,
+      "username": "adminUser",
+      "action": "LOGIN_ADMIN",
+      "details": "Administrative login initiated as role: ADMIN",
+      "ip_address": "2405:acc0:1504:366c:a940:43f2:88ed:5f5d, 169.254.169.126",
+      "log_id": 13,
+      "timestamp": "2026-07-25T16:55:29.689Z"
+    },
+    {
+      "user_type": "staff",
+      "user_id": 2,
+      "username": "staffMember",
+      "action": "LOGIN_ADMIN",
+      "details": "Administrative login initiated as role: STAFF",
+      "ip_address": "2405:acc0:1504:366c:a940:43f2:88ed:5f5d, 169.254.169.126",
+      "log_id": 12,
+      "timestamp": "2026-07-25T16:53:17.820Z"
+    },
+    {
+      "user_type": "admin",
+      "user_id": 1,
+      "username": "adminUser",
+      "action": "LOGIN_ADMIN",
+      "details": "Administrative login initiated as role: ADMIN",
+      "ip_address": "2405:acc0:1504:366c:a940:43f2:88ed:5f5d, 169.254.169.126",
+      "log_id": 11,
+      "timestamp": "2026-07-25T16:53:06.649Z"
+    },
+    {
+      "user_type": "admin",
+      "user_id": 1,
+      "username": "adminUser",
+      "action": "LOGIN_ADMIN",
+      "details": "Administrative login initiated as role: ADMIN",
+      "ip_address": "2405:acc0:1504:366c:a940:43f2:88ed:5f5d, 169.254.169.126",
+      "log_id": 10,
+      "timestamp": "2026-07-25T16:50:12.841Z"
+    },
+    {
+      "user_type": "admin",
+      "user_id": 1,
+      "username": "adminUser",
+      "action": "LOGIN_ADMIN",
+      "details": "Administrative login initiated as role: ADMIN",
+      "ip_address": "2405:acc0:1504:366c:a940:43f2:88ed:5f5d, 169.254.169.126",
+      "log_id": 9,
+      "timestamp": "2026-07-25T16:49:01.464Z"
+    },
+    {
+      "user_type": "staff",
+      "user_id": 2,
+      "username": "staffMember",
+      "action": "LOGIN_ADMIN",
+      "details": "Administrative login initiated as role: STAFF",
+      "ip_address": "2405:acc0:1504:366c:a940:43f2:88ed:5f5d, 169.254.169.126",
+      "log_id": 8,
+      "timestamp": "2026-07-25T16:43:40.432Z"
+    },
+    {
+      "user_type": "customer",
+      "user_id": 2,
+      "username": "lochan",
+      "action": "CANCEL_ORDER",
+      "details": "ORDER CANCELLED: Customer \"lochan\" (ID #2) cancelled Order #4 (Total NPR 2250). Items returned to store inventory.",
+      "ip_address": "2405:acc0:1504:366c:a940:43f2:88ed:5f5d, 169.254.169.126",
+      "log_id": 7,
+      "timestamp": "2026-07-24T16:25:13.020Z"
+    },
+    {
+      "user_type": "customer",
+      "user_id": 2,
+      "username": "lochan",
+      "action": "PLACE_ORDER",
+      "details": "Order #4 placed successfully. Total Amount: NPR 2250 across 5 unique lines.",
+      "ip_address": "2405:acc0:1504:366c:a940:43f2:88ed:5f5d, 169.254.169.126",
+      "log_id": 6,
+      "timestamp": "2026-07-24T16:22:52.719Z"
+    },
+    {
+      "user_type": "customer",
+      "user_id": 2,
+      "username": "lochan",
+      "action": "PLACE_ORDER",
+      "details": "Order #3 placed successfully. Total Amount: NPR 1230 across 2 unique lines.",
+      "ip_address": "2405:acc0:1504:366c:a940:43f2:88ed:5f5d, 169.254.169.126",
+      "log_id": 5,
+      "timestamp": "2026-07-24T16:22:07.410Z"
+    },
+    {
+      "user_type": "customer",
+      "user_id": 2,
+      "username": "lochan",
+      "action": "PLACE_ORDER",
+      "details": "Order #2 placed successfully. Total Amount: NPR 650 across 1 unique lines.",
+      "ip_address": "2405:acc0:1504:366c:a940:43f2:88ed:5f5d, 169.254.169.126",
+      "log_id": 4,
+      "timestamp": "2026-07-24T16:21:59.106Z"
+    },
+    {
+      "user_type": "customer",
+      "user_id": 2,
+      "username": "lochan",
+      "action": "PLACE_ORDER",
+      "details": "Order #1 placed successfully. Total Amount: NPR 120 across 1 unique lines.",
+      "ip_address": "2405:acc0:1504:366c:a940:43f2:88ed:5f5d, 169.254.169.126",
+      "log_id": 3,
+      "timestamp": "2026-07-24T16:10:39.383Z"
+    },
+    {
+      "user_type": "admin",
+      "user_id": 1,
+      "username": "adminUser",
+      "action": "DELETE_PRODUCT",
+      "details": "Removed Product: 'Cardamom (Alaichi) Large Gold' (ID: 6) from the active catalog.",
+      "ip_address": "2405:acc0:1504:366c:a940:43f2:88ed:5f5d, 169.254.169.126",
+      "log_id": 2,
+      "timestamp": "2026-07-24T14:53:40.185Z"
+    },
+    {
+      "log_id": 1,
+      "user_type": "system",
+      "user_id": null,
+      "username": "System Initialization",
+      "action": "Database Seeding",
+      "details": "Database successfully initialized with Nepali agricultural catalog, default administrator 'adminUser' (role: admin), staff member 'staffMember' (role: staff), and test customer 'ram@hamrobari.com'.",
+      "timestamp": "2026-07-24T14:53:02.592Z"
+    }
+  ]
+}

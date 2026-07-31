@@ -1,8 +1,0 @@
-{
-  "name": "Remix: Hamro Bari",
-  "description": "An integrated full-stack agricultural e-commerce platform supporting fresh farm trade, direct order placements, secure JWT authorization, and an administrative sales and inventory management suite.",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
-}
